@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Secure To-Do</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="please_login">Please login to continue</string>
+    <string name="email_or_username">Email or Username</string>
+    <string name="password">Password</string>
+    <string name="login_button">Login</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+
+    <!-- Sign Up Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="join_us">Join us to stay organized</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Main Screen -->
+    <string name="my_tasks">My Tasks</string>
+    <string name="logout">Logout</string>
+    <string name="empty_state">No tasks yet. Tap + to add one!</string>
+    <string name="add_task">Add Task</string>
+
+    <!-- Dialog & Items -->
+    <string name="add_new_task">Add New Task</string>
+    <string name="notes_optional">Notes (Optional)</string>
+    <string name="cancel">Cancel</string>
+    <string name="add">Add</string>
+    <string name="task_name_placeholder">Task Name</string>
+    <string name="notes_placeholder">Task notes go here...</string>
+    <string name="delete_task">Delete Task</string>
+</resources>

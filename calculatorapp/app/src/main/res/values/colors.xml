@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Calculator Colors -->
+    <color name="primaryColor">#6200EE</color>
+    <color name="primaryVariant">#3700B3</color>
+    <color name="secondaryColor">#03DAC6</color>
+
+    <color name="display_background">#F5F5F5</color>
+    <color name="text_display">#212121</color>
+
+    <color name="button_number">#FFFFFF</color>
+    <color name="button_operator">#F0F0F0</color>
+    <color name="button_equals">#6200EE</color>
+    <color name="button_clear">#CF6679</color>
+
+    <color name="text_button_dark">#212121</color>
+    <color name="text_button_light">#FFFFFF</color>
+</resources>
